@@ -1,0 +1,11 @@
+CREATE TABLE emergency_requests (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    patient_name VARCHAR(100) NOT NULL,
+    blood_group VARCHAR(5) NOT NULL,
+    units INT NOT NULL,
+    hospital VARCHAR(150) NOT NULL,
+    contact VARCHAR(20) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    proof_file VARCHAR(255) NOT NULL,
+    request_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

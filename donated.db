@@ -1,0 +1,9 @@
+CREATE TABLE donated (
+sno INT AUTO_INCREMENT PRIMARY KEY,
+id INT NOT NULL,
+unique_number VARCHAR(30) UNIQUE,
+donor_name VARCHAR(100),
+blood_group VARCHAR(5),
+units INT,
+donation_date DATETIME DEFAULT CURRENT_TIMESTAMP;
+);

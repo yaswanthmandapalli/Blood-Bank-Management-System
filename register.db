@@ -1,0 +1,12 @@
+CREATE TABLE donor (
+sno INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+age INT,
+gender VARCHAR(10),
+blood_group VARCHAR(5),
+mobile VARCHAR(15) UNIQUE,
+email VARCHAR(100) UNIQUE,
+address TEXT,
+latitude VARCHAR(50),
+longitude VARCHAR(50)
+);

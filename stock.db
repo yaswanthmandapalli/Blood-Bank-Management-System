@@ -1,0 +1,27 @@
+#DataBase
+CREATE TABLE stock (
+sno INT AUTO_INCREMENT PRIMARY KEY,
+blood_group VARCHAR(5) UNIQUE NOT NULL,
+units INT NOT NULL DEFAULT 0
+);
+
+#Insert the units
+INSERT IGNORE INTO stock (blood_group, units) VALUES
+('A+',0),
+('A-',0),
+('B+',0),
+('B-',0),
+('O+',0),
+('O-',0),
+('AB+',0),
+('AB-',0);
+
+#Updating the units
+UPDATE stock SET units = 5 WHERE blood_group = 'A+';
+UPDATE stock SET units = 3 WHERE blood_group = 'A-';
+UPDATE stock SET units = 6 WHERE blood_group = 'B+';
+UPDATE stock SET units = 4 WHERE blood_group = 'B-';
+UPDATE stock SET units = 8 WHERE blood_group = 'O+';
+UPDATE stock SET units = 2 WHERE blood_group = 'O-';
+UPDATE stock SET units = 1 WHERE blood_group = 'AB+';
+UPDATE stock SET units = 7 WHERE blood_group = 'AB-';

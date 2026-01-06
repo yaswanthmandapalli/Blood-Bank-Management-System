@@ -1,0 +1,8 @@
+CREATE TABLE donated_live (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    mobile VARCHAR(15),
+    donor_code VARCHAR(50),
+    donated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
